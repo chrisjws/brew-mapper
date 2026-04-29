@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Mapper - US Brewery Visit Tracker</title>
+    <link rel="stylesheet" href="lib/leaflet.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="app">
+        <div id="map"></div>
+
+        <!-- Toolbar -->
+        <div id="toolbar">
+            <button id="btn-export" class="toolbar-btn" title="Export as CSV">Export CSV</button>
+            <button id="btn-import" class="toolbar-btn" title="Import from CSV">Import CSV</button>
+            <input type="file" id="file-import" accept=".csv" hidden>
+        </div>
+
+        <!-- State Counter -->
+        <div id="state-counter">
+            <span id="visited-count">0</span> / <span id="total-states">50</span> states
+            <div id="dc-counter"><span id="dc-visited">0</span> / 1 DC</div>
+        </div>
+
+        <!-- Hover Tooltip -->
+        <div id="hover-tooltip" class="hidden"></div>
+
+        <!-- State Detail Overlay -->
+        <div id="overlay" class="overlay hidden">
+            <div class="overlay-header">
+                <h2 id="overlay-state-name"></h2>
+                <button id="overlay-close" class="btn-close">&times;</button>
+            </div>
+            <div id="overlay-content">
+                <div id="location-list"></div>
+                <div id="no-locations" class="empty-msg">No locations added yet. Click the button below to add one.</div>
+            </div>
+            <div class="overlay-footer">
+                <button id="overlay-add-btn" class="btn btn-primary btn-add">+ Add Location</button>
+            </div>
+        </div>
+
+        <!-- Add Location Modal -->
+        <div id="modal-backdrop" class="modal-backdrop hidden">
+            <div class="modal">
+                <h3>Add Location</h3>
+                <form id="add-location-form">
+                    <label for="loc-name">Brewery / Location Name</label>
+                    <input type="text" id="loc-name" placeholder="e.g. Great Divide Brewing" required>
+                    <label for="loc-date">Date Visited (optional)</label>
+                    <input type="date" id="loc-date">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="loc-visited"> Mark as visited
+                    </label>
+                    <div class="modal-actions">
+                        <button type="button" id="modal-cancel" class="btn btn-secondary">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="lib/leaflet.js"></script>
+    <script src="data/us-states.js"></script>
+    <script src="data/breweries.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
