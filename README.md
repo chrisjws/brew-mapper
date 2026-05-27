@@ -7,7 +7,7 @@ A fully offline US brewery visit tracker. Click states to see breweries, mark th
 ### Option 1: Just Open It (No Setup Required)
 
 1. Download or clone this repository
-2. Open the `public/index.html` file in any web browser (double-click it)
+2. Open the `docs/index.html` file in any web browser (double-click it)
 3. That's it — the app runs entirely in your browser
 
 Your data is saved automatically in your browser's local storage. Use **Export CSV** to back up your progress, and **Import CSV** to restore it later or move to another device.
