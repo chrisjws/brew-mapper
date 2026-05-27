@@ -2,6 +2,10 @@
 
 A fully offline US brewery visit tracker. Click states to see breweries, mark them as visited, and watch your map fill in.
 
+## Live Demo
+
+Try it at [chrisjws.github.io/brew-mapper](https://chrisjws.github.io/brew-mapper)
+
 ## How to Run
 
 ### Option 1: Just Open It (No Setup Required)
